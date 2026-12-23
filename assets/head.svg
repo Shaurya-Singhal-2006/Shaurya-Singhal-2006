@@ -1,8 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 176" width="1000" height="176" shape-rendering="crispEdges" role="img" aria-label="Shaurya Singhal">
-  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern>
+  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.15"/></pattern>
     <clipPath id="frame"><path d="M10 0H990V10H1000V166H990V176H10V166H0V10H10Z"/></clipPath>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b24"/><stop offset="1" stop-color="#161e52"/></linearGradient>
     <linearGradient id="sweep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff3df2" stop-opacity="0"/><stop offset="0.5" stop-color="#ff3df2" stop-opacity="0.14"/><stop offset="1" stop-color="#ff3df2" stop-opacity="0"/></linearGradient>
+  
+    <linearGradient id="neon-type" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffe2fc"/><stop offset=".34" stop-color="#ff95f4"/>
+      <stop offset=".55" stop-color="#ff58ee"/><stop offset="1" stop-color="#e338fa"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffaff5"/><stop offset=".5" stop-color="#ff3df2"/>
+      <stop offset=".51" stop-color="#e327e9"/><stop offset="1" stop-color="#9a46ff"/>
+    </linearGradient>
+    <g id="meteor">
+      <path fill="#5cc8ff" opacity=".32" d="M12 -4h11v2H12zM23 -6h8v2h-8zM31 -8h6v2h-6z"/>
+      <path fill="#5cc8ff" d="M3 0h5v2H3zM8 -2h7v2H8z"/>
+      <path fill="#e9e6ff" d="M0 -2h3v7H0zM-2 0h7v3h-7z"/>
+    </g>
+    <g id="shine"><path fill="#ffecff" d="M-1 -6h2v12h-2zM-6 -1H6v2H-6zM-2 -2h4v4h-4z"/></g>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1000" height="176" fill="url(#sky)"/>
@@ -50,15 +65,23 @@
 <rect x="870" y="126" width="3" height="3" fill="#ffffff"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="2.4s" begin="-1.5s" repeatCount="indefinite"/></rect>
 <rect x="882" y="150" width="2" height="2" fill="#f4a6dc"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="1.6s" begin="-2.1s" repeatCount="indefinite"/></rect>
 <rect x="170" y="62" width="2" height="2" fill="#ffffff"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="2.4s" begin="-1.4s" repeatCount="indefinite"/></rect>
-    <g><polygon points="60,70 88,98 60,126 32,98" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="92,70 120,98 92,126 64,98" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><animate attributeName="opacity" values="1;0.55;1;0.8" calcMode="discrete" dur="2.2s" repeatCount="indefinite"/></g>
-    <g><polygon points="908,70 936,98 908,126 880,98" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="940,70 968,98 940,126 912,98" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><animate attributeName="opacity" values="0.8;1;0.55;1" calcMode="discrete" dur="2.2s" repeatCount="indefinite"/></g>
+    <g transform="translate(347 9)"><g opacity="0"><use href="#meteor"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-180 42;-180 42" keyTimes="0;.115;1" begin="-0.06s" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.95;.7;0;0" keyTimes="0;.022;.083;.115;1" begin="-0.06s" dur="9s" repeatCount="indefinite"/>
+    </g></g><g transform="translate(901 14)"><g opacity="0"><use href="#meteor"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-180 42;-180 42" keyTimes="0;.115;1" begin="-4.3s" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.95;.7;0;0" keyTimes="0;.022;.083;.115;1" begin="-4.3s" dur="9s" repeatCount="indefinite"/>
+    </g></g><g transform="translate(146 58)"><use href="#shine"/><animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;.20;.25;.36;1" begin="-1s" dur="4.6s" repeatCount="indefinite"/></g><g transform="translate(853 128)"><use href="#shine"/><animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;.20;.25;.36;1" begin="-3s" dur="4.6s" repeatCount="indefinite"/></g>
+    <g><polygon points="60,70 88,98 60,126 32,98" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="92,70 120,98 92,126 64,98" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><animate attributeName="opacity" values="1;0.82;1;0.94" calcMode="discrete" dur="2.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 4;0 0" dur="4s" repeatCount="indefinite"/></g>
+    <g><polygon points="908,70 936,98 908,126 880,98" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="940,70 968,98 940,126 912,98" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><animate attributeName="opacity" values="0.94;1;0.82;1" calcMode="discrete" dur="2.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0;0 4;0 0" dur="4s" repeatCount="indefinite"/></g>
+    <path d="M298 47h46m312 0h46" stroke="#4068c9" stroke-width="2"/><path d="M338 44h6v6h-6zM656 44h6v6h-6z" fill="#5cc8ff"/>
     <text x="500" y="54" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="19" font-weight="700" letter-spacing="7" fill="#f4a6dc">HI THERE, I'M</text>
-    <text x="504" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="62" font-weight="800" letter-spacing="4" fill="#2b6fd6">SHAURYA SINGHAL<animate attributeName="x" values="504;507;504;502" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>
-    <text x="500" y="122" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="62" font-weight="800" letter-spacing="4" fill="#ff3df2">SHAURYA SINGHAL</text>
+    <text x="504" y="126" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="65" font-weight="800" letter-spacing="4" fill="#2b6fd6">SHAURYA SINGHAL<animate attributeName="x" values="504;506;504;503" calcMode="discrete" dur="3s" repeatCount="indefinite"/></text>
+    <text x="500" y="122" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="65" font-weight="800" letter-spacing="4" fill="url(#neon-type)">SHAURYA SINGHAL</text>
     <rect width="1000" height="176" fill="url(#sl)"/>
     <rect width="1000" height="50" fill="url(#sweep)"><animate attributeName="y" values="-50;176" dur="6s" repeatCount="indefinite"/></rect>
   </g>
   <path d="M10 0H990V10H1000V166H990V176H10V166H0V10H10Z" fill="none" stroke="#2b6fd6" stroke-width="3"/>
   <path d="M10 0H990V10H1000V166H990V176H10V166H0V10H10Z" fill="none" stroke="#ff3df2" stroke-width="3" pathLength="1000" stroke-dasharray="120 880">
-    <animate attributeName="stroke-dashoffset" values="1000;750;500;250;0" calcMode="discrete" dur="6s" repeatCount="indefinite"/></path>
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="9s" repeatCount="indefinite"/></path>
 </svg>

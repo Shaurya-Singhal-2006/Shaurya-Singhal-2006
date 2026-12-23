@@ -1,7 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" shape-rendering="crispEdges" role="img" aria-label="Thanks for stopping by">
-  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern>
+  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.15"/></pattern>
     <clipPath id="frame"><path d="M10 0H990V10H1000V220H990V230H10V220H0V10H10Z"/></clipPath>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b24"/><stop offset="1" stop-color="#161e52"/></linearGradient>
+  
+    <linearGradient id="neon-type" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffe2fc"/><stop offset=".34" stop-color="#ff95f4"/>
+      <stop offset=".55" stop-color="#ff58ee"/><stop offset="1" stop-color="#e338fa"/>
+    </linearGradient>
+    <linearGradient id="facet" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffaff5"/><stop offset=".5" stop-color="#ff3df2"/>
+      <stop offset=".51" stop-color="#e327e9"/><stop offset="1" stop-color="#9a46ff"/>
+    </linearGradient>
+    <g id="meteor">
+      <path fill="#5cc8ff" opacity=".32" d="M12 -4h11v2H12zM23 -6h8v2h-8zM31 -8h6v2h-6z"/>
+      <path fill="#5cc8ff" d="M3 0h5v2H3zM8 -2h7v2H8z"/>
+      <path fill="#e9e6ff" d="M0 -2h3v7H0zM-2 0h7v3h-7z"/>
+    </g>
+    <g id="shine"><path fill="#ffecff" d="M-1 -6h2v12h-2zM-6 -1H6v2H-6zM-2 -2h4v4h-4z"/></g>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="1000" height="230" fill="url(#sky)"/>
@@ -51,17 +66,21 @@
 <rect x="818" y="34" width="4" height="4" fill="#ffffff"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="1.6s" begin="-1.9s" repeatCount="indefinite"/></rect>
 <rect x="442" y="14" width="2" height="2" fill="#ffffff"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="1.6s" begin="-1.6s" repeatCount="indefinite"/></rect>
 <rect x="94" y="30" width="4" height="4" fill="#ff3df2"><animate attributeName="opacity" values="1;0.15;1;0.6" calcMode="discrete" dur="2.0s" begin="-2.2s" repeatCount="indefinite"/></rect>
-    <g><polygon points="470,24 498,52 470,80 442,52" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="506,24 534,52 506,80 478,52" fill="#ff3df2" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/>
-      <animate attributeName="opacity" values="1;0.6;1;0.8" calcMode="discrete" dur="2s" repeatCount="indefinite"/></g>
+    <g transform="translate(861 18)"><g opacity="0"><use href="#meteor"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-180 42;-180 42" keyTimes="0;.115;1" begin="-1.6s" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;.95;.7;0;0" keyTimes="0;.022;.083;.115;1" begin="-1.6s" dur="9s" repeatCount="indefinite"/>
+    </g></g><g transform="translate(554 52)"><use href="#shine"/><animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;.20;.25;.36;1" begin="-1s" dur="4.6s" repeatCount="indefinite"/></g><g transform="translate(420 56)"><use href="#shine"/><animate attributeName="opacity" values="0;0;.95;0;0" keyTimes="0;.20;.25;.36;1" begin="-3s" dur="4.6s" repeatCount="indefinite"/></g>
+    <g transform="translate(12 0)"><g><polygon points="470,24 498,52 470,80 442,52" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/><polygon points="506,24 534,52 506,80 478,52" fill="url(#facet)" stroke="#2b6fd6" stroke-width="3" stroke-linejoin="miter"/>
+      <animate attributeName="opacity" values="1;0.85;1;0.95" calcMode="discrete" dur="2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0;0 3;0 0" dur="4s" repeatCount="indefinite"/></g></g>
     <text x="503" y="123" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="32" font-weight="800" letter-spacing="2" fill="#2b6fd6">THANKS FOR STOPPING BY!</text>
-    <text x="500" y="120" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="32" font-weight="800" letter-spacing="2" fill="#ff3df2">THANKS FOR STOPPING BY!</text>
+    <text x="500" y="120" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="32" font-weight="800" letter-spacing="2" fill="url(#neon-type)">THANKS FOR STOPPING BY!</text>
     <text x="500" y="156" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" letter-spacing="3" fill="#f4a6dc">▶ PRESS START TO COLLABORATE
-      <animate attributeName="opacity" values="1;0" calcMode="discrete" keyTimes="0;0.5" dur="1.4s" repeatCount="indefinite"/></text>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2s" repeatCount="indefinite"/></text>
     <rect y="196" width="1000" height="34" fill="#070b24"/>
     <line x1="0" y1="205" x2="1000" y2="205" stroke="#2b6fd6" stroke-width="8" stroke-dasharray="16 8">
-      <animate attributeName="stroke-dashoffset" values="0;-24" calcMode="discrete" keyTimes="0;0.5" dur="0.9s" repeatCount="indefinite"/></line>
+      <animate attributeName="stroke-dashoffset" values="0;-24" dur="1.2s" repeatCount="indefinite"/></line>
     <line x1="0" y1="218" x2="1000" y2="218" stroke="#ff3df2" stroke-width="4" stroke-dasharray="8 16" opacity="0.8">
-      <animate attributeName="stroke-dashoffset" values="0;24" calcMode="discrete" keyTimes="0;0.5" dur="0.9s" repeatCount="indefinite"/></line>
+      <animate attributeName="stroke-dashoffset" values="0;24" dur="1.2s" repeatCount="indefinite"/></line>
     <rect width="1000" height="230" fill="url(#sl)"/>
   </g>
   <path d="M10 0H990V10H1000V220H990V230H10V220H0V10H10Z" fill="none" stroke="#2b6fd6" stroke-width="3"/>

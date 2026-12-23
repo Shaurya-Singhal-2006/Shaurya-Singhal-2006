@@ -1,143 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 466" width="1000" height="466" shape-rendering="crispEdges" role="img" aria-label="Skills and tech stack">
-  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.28"/></pattern></defs>
-<text x="24" y="26" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ LANGUAGES</text>
-<g transform="translate(24 40)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.0s" repeatCount="indefinite"/>
-  <path d="M4 0H52V4H56V32H52V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H52V4H56V32H52V36H4V32H0V4H4Z" fill="#ff3df2" opacity="0.12"/>
-  <path d="M4 0H52V4H56V32H52V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H52V4H56V32H52V36H4V32H0V4H4Z" fill="none" stroke="#ff3df2" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ff3df2"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.0s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ff3df2">C</text>
-</g></g>
-<g transform="translate(92 40)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.2s" repeatCount="indefinite"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="#5cc8ff" opacity="0.12"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="none" stroke="#5cc8ff" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#5cc8ff"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.2s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#5cc8ff">Java</text>
-</g></g>
-<g transform="translate(186 40)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.4s" repeatCount="indefinite"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#ffb703" opacity="0.12"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ffb703"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.4s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ffb703">Python</text>
-</g></g>
-<g transform="translate(298 40)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.6s" repeatCount="indefinite"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="#4ade80" opacity="0.12"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="none" stroke="#4ade80" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#4ade80"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.6s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#4ade80">JavaScript</text>
-</g></g>
-<g transform="translate(445 40)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.8s" repeatCount="indefinite"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#f4a6dc" opacity="0.12"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="none" stroke="#f4a6dc" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#f4a6dc"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.8s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#f4a6dc">SQL</text>
-</g></g>
-<text x="24" y="118" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ WEB</text>
-<g transform="translate(24 132)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-1.0s" repeatCount="indefinite"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="#ff7a59" opacity="0.12"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H78V4H82V32H78V36H4V32H0V4H4Z" fill="none" stroke="#ff7a59" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ff7a59"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-1.0s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ff7a59">HTML</text>
-</g></g>
-<g transform="translate(118 132)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-1.2s" repeatCount="indefinite"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#ff3df2" opacity="0.12"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="none" stroke="#ff3df2" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ff3df2"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-1.2s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ff3df2">CSS</text>
-</g></g>
-<g transform="translate(204 132)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-1.4s" repeatCount="indefinite"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="#5cc8ff" opacity="0.12"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="none" stroke="#5cc8ff" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#5cc8ff"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-1.4s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#5cc8ff">React</text>
-</g></g>
-<g transform="translate(307 132)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.0s" repeatCount="indefinite"/>
-  <path d="M4 0H148V4H152V32H148V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H148V4H152V32H148V36H4V32H0V4H4Z" fill="#ffb703" opacity="0.12"/>
-  <path d="M4 0H148V4H152V32H148V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H148V4H152V32H148V36H4V32H0V4H4Z" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ffb703"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.0s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ffb703">React Native</text>
-</g></g>
-<text x="24" y="210" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ DATABASES</text>
-<g transform="translate(24 224)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.2s" repeatCount="indefinite"/>
-  <path d="M4 0H104V4H108V32H104V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H104V4H108V32H104V36H4V32H0V4H4Z" fill="#4ade80" opacity="0.12"/>
-  <path d="M4 0H104V4H108V32H104V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H104V4H108V32H104V36H4V32H0V4H4Z" fill="none" stroke="#4ade80" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#4ade80"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.2s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#4ade80">MongoDB</text>
-</g></g>
-<g transform="translate(144 224)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.4s" repeatCount="indefinite"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="#f4a6dc" opacity="0.12"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H131V4H135V32H131V36H4V32H0V4H4Z" fill="none" stroke="#f4a6dc" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#f4a6dc"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.4s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#f4a6dc">PostgreSQL</text>
-</g></g>
-<text x="24" y="302" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ DATA</text>
-<g transform="translate(24 316)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.6s" repeatCount="indefinite"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="#ff7a59" opacity="0.12"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H87V4H91V32H87V36H4V32H0V4H4Z" fill="none" stroke="#ff7a59" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ff7a59"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.6s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ff7a59">NumPy</text>
-</g></g>
-<g transform="translate(127 316)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-0.8s" repeatCount="indefinite"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#ff3df2" opacity="0.12"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="none" stroke="#ff3df2" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ff3df2"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-0.8s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ff3df2">Pandas</text>
-</g></g>
-<text x="24" y="394" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="13" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ TOOLS</text>
-<g transform="translate(24 408)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-1.0s" repeatCount="indefinite"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="#5cc8ff" opacity="0.12"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H70V4H74V32H70V36H4V32H0V4H4Z" fill="none" stroke="#5cc8ff" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#5cc8ff"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-1.0s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#5cc8ff">Git</text>
-</g></g>
-<g transform="translate(110 408)"><g>
-  <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" calcMode="discrete" keyTimes="0;0.5;1" dur="1.8s" begin="-1.2s" repeatCount="indefinite"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#0d1233"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="#ffb703" opacity="0.12"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="url(#sl)"/>
-  <path d="M4 0H96V4H100V32H96V36H4V32H0V4H4Z" fill="none" stroke="#ffb703" stroke-width="2"/>
-  <rect x="13" y="14.0" width="8" height="8" fill="#ffb703"><animate attributeName="opacity" values="1;0.2" calcMode="discrete" dur="1.2s" begin="-1.2s" repeatCount="indefinite"/></rect>
-  <text x="31" y="23.0" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#ffb703">GitHub</text>
-</g></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 755 480" width="755" height="480" shape-rendering="crispEdges" role="img" aria-label="Skills and tech stack">
+  <defs><pattern id="sl" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern></defs>
+  <text x="18" y="22" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ LANGUAGES</text>
+<rect x="160" y="17" width="577" height="1" fill="#2b6fd6" opacity=".32"/>
+  <g transform="translate(18 38)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-5.00s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H66V5H71V37H66V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H66V5H71V37H66V42H5V37H0V5H5Z" fill="#ff3df2" fill-opacity=".09" stroke="#ff3df2" stroke-width="2"/>
+    <path d="M5 0H66V5H71V37H66V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#7dafff" d="M5 0h3v1h-3zM3 1h5v1h-5zM1 2h7v1h-7zM0 3h5v1h-5zM0 4h3v1h-3zM0 5h3v1h-3zM0 6h3v1h-3zM0 7h3v1h-3z"/><path fill="#3362ba" d="M8 1h2v1h-2zM8 2h4v1h-4zM8 3h5v1h-5zM10 4h3v1h-3zM10 5h3v1h-3zM8 6h5v1h-5zM8 7h5v1h-5zM0 8h3v1h-3zM10 8h3v1h-3zM0 9h3v1h-3zM10 9h3v1h-3zM1 10h4v1h-4zM8 10h4v1h-4zM3 11h7v1h-7zM5 12h3v1h-3z"/><path fill="#e9e6ff" d="M5 3h3v1h-3zM3 4h7v1h-7zM3 5h2v1h-2zM8 5h2v1h-2zM3 6h2v1h-2zM3 7h2v1h-2zM3 8h2v1h-2zM8 8h2v1h-2zM3 9h7v1h-7zM5 10h3v1h-3z"/><path fill="#264791" d="M5 5h1v1h-1zM5 8h1v1h-1z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ff3df2">C</text>
+  </g></g>
+  <g transform="translate(104 38)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.77s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="#5cc8ff" fill-opacity=".09" stroke="#5cc8ff" stroke-width="2"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#ff9e38" d="M7 0h1v1h-1zM6 1h2v1h-2zM5 2h2v1h-2zM4 3h2v1h-2zM5 4h1v1h-1zM7 4h1v1h-1zM6 5h1v1h-1z"/><path fill="#ff544a" d="M9 2h1v1h-1zM7 3h2v1h-2zM6 4h1v1h-1zM7 5h1v1h-1z"/><path fill="#72bcea" d="M2 6h9v1h-9zM4 7h3v1h-3zM8 7h2v1h-2zM11 7h1v1h-1zM3 8h1v1h-1zM7 8h3v1h-3zM11 8h1v1h-1zM4 9h5v1h-5zM10 9h1v1h-1zM2 10h1v1h-1zM10 10h1v1h-1zM0 11h1v1h-1zM2 11h9v1h-9zM12 11h1v1h-1zM1 12h11v1h-11z"/><path fill="#e9e6ff" d="M3 7h1v1h-1zM7 7h1v1h-1zM4 8h3v1h-3z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#5cc8ff">Java</text>
+  </g></g>
+  <g transform="translate(220 38)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.54s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#ffb703" fill-opacity=".09" stroke="#ffb703" stroke-width="2"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#58a3e3" d="M4 0h5v1h-5zM3 1h1v1h-1zM5 1h5v1h-5zM3 2h7v1h-7zM6 3h4v1h-4zM1 4h10v1h-10zM0 5h10v1h-10zM0 6h5v1h-5zM0 7h4v1h-4zM1 8h2v1h-2z"/><path fill="#e9e6ff" d="M4 1h1v1h-1zM8 11h1v1h-1z"/><path fill="#ffdb47" d="M11 4h1v1h-1zM10 5h3v1h-3zM8 6h5v1h-5zM4 7h9v1h-9zM3 8h9v1h-9zM3 9h4v1h-4zM3 10h7v1h-7zM3 11h5v1h-5zM9 11h1v1h-1zM4 12h5v1h-5z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ffb703">Python</text>
+  </g></g>
+  <g transform="translate(356 38)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.31s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-width="2"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#ffdc32" d="M0 0h13v1h-13zM0 1h13v1h-13zM0 2h13v1h-13zM0 3h13v1h-13zM0 4h13v1h-13zM0 5h5v1h-5zM7 5h1v1h-1zM12 5h1v1h-1zM0 6h5v1h-5zM7 6h1v1h-1zM9 6h4v1h-4zM0 7h5v1h-5zM7 7h1v1h-1zM11 7h2v1h-2zM0 8h5v1h-5zM7 8h2v1h-2zM12 8h1v1h-1zM0 9h2v1h-2zM4 9h1v1h-1zM7 9h3v1h-3zM12 9h1v1h-1zM0 10h2v1h-2zM6 10h2v1h-2zM12 10h1v1h-1zM0 11h13v1h-13zM0 12h13v1h-13z"/><path fill="#090e29" d="M5 5h2v1h-2zM8 5h4v1h-4zM5 6h2v1h-2zM8 6h1v1h-1zM5 7h2v1h-2zM8 7h3v1h-3zM5 8h2v1h-2zM9 8h3v1h-3zM2 9h2v1h-2zM5 9h2v1h-2zM10 9h2v1h-2zM2 10h4v1h-4zM8 10h4v1h-4z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#4ade80">JavaScript</text>
+  </g></g>
+  <g transform="translate(532 38)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.08s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#f4a6dc" fill-opacity=".09" stroke="#f4a6dc" stroke-width="2"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#7ad9ff" d="M2 0h9v1h-9zM1 1h2v1h-2zM10 1h2v1h-2zM0 2h2v1h-2zM11 2h2v1h-2zM1 3h11v1h-11zM2 4h8v1h-8zM1 5h2v1h-2zM10 5h2v1h-2zM2 6h2v1h-2zM9 6h2v1h-2zM3 7h7v1h-7zM11 7h1v1h-1zM1 8h2v1h-2zM10 8h2v1h-2zM2 9h2v1h-2zM9 9h2v1h-2zM3 10h7v1h-7zM11 10h1v1h-1z"/><path fill="#e9e6ff" d="M3 1h7v1h-7zM2 2h9v1h-9zM4 6h5v1h-5zM4 9h5v1h-5z"/><path fill="#388bc0" d="M0 3h1v1h-1zM12 3h1v1h-1zM0 4h2v1h-2zM10 4h3v1h-3zM0 5h1v1h-1zM3 5h7v1h-7zM12 5h1v1h-1zM0 6h2v1h-2zM11 6h2v1h-2zM0 7h3v1h-3zM10 7h1v1h-1zM12 7h1v1h-1zM0 8h1v1h-1zM3 8h7v1h-7zM12 8h1v1h-1zM0 9h2v1h-2zM11 9h2v1h-2zM0 10h3v1h-3zM10 10h1v1h-1zM12 10h1v1h-1zM1 11h11v1h-11zM2 12h9v1h-9z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#f4a6dc">SQL</text>
+  </g></g>
+  <text x="18" y="118" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ WEB</text>
+<rect x="88" y="113" width="649" height="1" fill="#2b6fd6" opacity=".32"/>
+  <g transform="translate(18 134)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.65s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="#ff7a59" fill-opacity=".09" stroke="#ff7a59" stroke-width="2"/>
+    <path d="M5 0H96V5H101V37H96V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#f15426" d="M0 0h13v1h-13zM0 1h7v1h-7zM0 2h2v1h-2zM12 2h1v1h-1zM0 3h2v1h-2zM4 3h3v1h-3zM12 3h1v1h-1zM0 4h2v1h-2zM4 4h3v1h-3zM12 4h1v1h-1zM1 5h1v1h-1zM1 6h6v1h-6zM1 7h1v1h-1zM4 7h3v1h-3zM1 8h1v1h-1zM4 8h3v1h-3zM1 9h2v1h-2zM2 10h3v1h-3zM4 11h3v1h-3zM6 12h1v1h-1z"/><path fill="#ff8545" d="M7 1h6v1h-6zM11 2h1v1h-1zM7 3h5v1h-5zM7 4h5v1h-5zM11 5h1v1h-1zM7 6h2v1h-2zM11 6h1v1h-1zM7 7h2v1h-2zM11 7h1v1h-1zM7 8h2v1h-2zM11 8h1v1h-1zM10 9h2v1h-2zM8 10h3v1h-3zM7 11h2v1h-2z"/><path fill="#e9e6ff" d="M2 2h9v1h-9zM2 3h2v1h-2zM2 4h2v1h-2zM2 5h9v1h-9zM9 6h2v1h-2zM2 7h2v1h-2zM9 7h2v1h-2zM2 8h2v1h-2zM9 8h2v1h-2zM3 9h7v1h-7zM5 10h3v1h-3z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ff7a59">HTML</text>
+  </g></g>
+  <g transform="translate(134 134)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.42s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#ff3df2" fill-opacity=".09" stroke="#ff3df2" stroke-width="2"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#187ee0" d="M0 0h13v1h-13zM0 1h7v1h-7zM0 2h2v1h-2zM12 2h1v1h-1zM0 3h7v1h-7zM12 3h1v1h-1zM0 4h7v1h-7zM12 4h1v1h-1zM1 5h2v1h-2zM1 6h6v1h-6zM1 7h1v1h-1zM4 7h3v1h-3zM1 8h1v1h-1zM4 8h3v1h-3zM1 9h2v1h-2zM2 10h3v1h-3zM4 11h3v1h-3zM6 12h1v1h-1z"/><path fill="#4ab6ff" d="M7 1h6v1h-6zM11 2h1v1h-1zM7 3h1v1h-1zM11 3h1v1h-1zM7 4h1v1h-1zM10 4h2v1h-2zM10 5h2v1h-2zM7 6h2v1h-2zM11 6h1v1h-1zM7 7h2v1h-2zM11 7h1v1h-1zM7 8h2v1h-2zM11 8h1v1h-1zM10 9h2v1h-2zM8 10h3v1h-3zM7 11h2v1h-2z"/><path fill="#e9e6ff" d="M2 2h9v1h-9zM8 3h3v1h-3zM8 4h2v1h-2zM3 5h7v1h-7zM9 6h2v1h-2zM2 7h2v1h-2zM9 7h2v1h-2zM2 8h2v1h-2zM9 8h2v1h-2zM3 9h7v1h-7zM5 10h3v1h-3z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ff3df2">CSS</text>
+  </g></g>
+  <g transform="translate(240 134)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.19s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="#5cc8ff" fill-opacity=".09" stroke="#5cc8ff" stroke-width="2"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#65deff" d="M2 0h2v1h-2zM9 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM11 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM4 3h5v1h-5zM10 3h1v1h-1zM1 4h3v1h-3zM6 4h1v1h-1zM9 4h3v1h-3zM0 5h1v1h-1zM3 5h1v1h-1zM5 5h3v1h-3zM9 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM5 6h3v1h-3zM9 6h1v1h-1zM12 6h1v1h-1zM1 7h3v1h-3zM6 7h1v1h-1zM9 7h3v1h-3zM2 8h1v1h-1zM4 8h5v1h-5zM10 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM2 11h2v1h-2zM9 11h2v1h-2z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#5cc8ff">React</text>
+  </g></g>
+  <g transform="translate(366 134)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-3.96s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H176V5H181V37H176V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H176V5H181V37H176V42H5V37H0V5H5Z" fill="#ffb703" fill-opacity=".09" stroke="#ffb703" stroke-width="2"/>
+    <path d="M5 0H176V5H181V37H176V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#7fafff" d="M2 0h2v1h-2zM9 0h2v1h-2zM1 1h1v1h-1zM4 1h1v1h-1zM8 1h1v1h-1zM11 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM11 2h1v1h-1zM2 3h1v1h-1zM4 3h5v1h-5zM10 3h1v1h-1zM1 4h3v1h-3zM6 4h1v1h-1zM9 4h3v1h-3zM0 5h1v1h-1zM3 5h1v1h-1zM5 5h3v1h-3zM9 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM5 6h3v1h-3zM9 6h1v1h-1zM12 6h1v1h-1zM1 7h3v1h-3zM6 7h1v1h-1zM9 7h3v1h-3zM2 8h1v1h-1zM4 8h5v1h-5zM10 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM11 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM8 10h1v1h-1zM11 10h1v1h-1zM2 11h2v1h-2zM9 11h2v1h-2z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ffb703">React Native</text>
+  </g></g>
+  <text x="18" y="214" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ DATABASES</text>
+<rect x="160" y="209" width="577" height="1" fill="#2b6fd6" opacity=".32"/>
+  <g transform="translate(18 230)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.30s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H126V5H131V37H126V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H126V5H131V37H126V42H5V37H0V5H5Z" fill="#4ade80" fill-opacity=".09" stroke="#4ade80" stroke-width="2"/>
+    <path d="M5 0H126V5H131V37H126V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#48d26c" d="M6 0h1v1h-1zM5 1h2v1h-2zM4 2h3v1h-3zM3 3h4v1h-4zM2 4h5v1h-5zM2 5h5v1h-5zM2 6h5v1h-5zM2 7h5v1h-5zM3 8h4v1h-4zM4 9h3v1h-3zM5 10h2v1h-2z"/><path fill="#179953" d="M7 2h1v1h-1zM7 3h2v1h-2zM7 4h3v1h-3zM7 5h3v1h-3zM7 6h3v1h-3zM7 7h3v1h-3zM7 8h2v1h-2zM7 9h1v1h-1zM7 10h1v1h-1z"/><path fill="#b8e584" d="M6 11h1v1h-1zM6 12h1v1h-1z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#4ade80">MongoDB</text>
+  </g></g>
+  <g transform="translate(164 230)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-4.07s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="#f4a6dc" fill-opacity=".09" stroke="#f4a6dc" stroke-width="2"/>
+    <path d="M5 0H156V5H161V37H156V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#bceaff" d="M1 0h3v1h-3zM6 0h6v1h-6zM0 1h1v1h-1zM5 1h1v1h-1zM12 1h1v1h-1zM0 2h1v1h-1zM3 2h1v1h-1zM11 2h2v1h-2zM0 3h1v1h-1zM3 3h1v1h-1zM7 3h1v1h-1zM11 3h2v1h-2zM0 4h1v1h-1zM3 4h1v1h-1zM5 4h1v1h-1zM9 4h1v1h-1zM11 4h2v1h-2zM0 5h1v1h-1zM3 5h1v1h-1zM7 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM0 6h1v1h-1zM3 6h1v1h-1zM7 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM1 7h1v1h-1zM3 7h1v1h-1zM6 7h1v1h-1zM10 7h2v1h-2zM1 8h4v1h-4zM6 8h3v1h-3zM11 8h2v1h-2zM3 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM9 9h4v1h-4zM2 10h3v1h-3zM7 10h1v1h-1zM5 11h1v1h-1zM7 11h1v1h-1zM6 12h2v1h-2z"/><path fill="#427ab2" d="M1 1h4v1h-4zM6 1h6v1h-6zM1 2h2v1h-2zM4 2h7v1h-7zM1 3h2v1h-2zM4 3h3v1h-3zM8 3h3v1h-3zM1 4h2v1h-2zM4 4h1v1h-1zM6 4h3v1h-3zM10 4h1v1h-1zM1 5h2v1h-2zM4 5h3v1h-3zM8 5h2v1h-2zM11 5h1v1h-1zM1 6h2v1h-2zM4 6h3v1h-3zM8 6h2v1h-2zM11 6h1v1h-1zM2 7h1v1h-1zM4 7h2v1h-2zM7 7h3v1h-3zM5 8h1v1h-1zM9 8h2v1h-2zM4 9h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM6 11h1v1h-1z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#f4a6dc">PostgreSQL</text>
+  </g></g>
+  <text x="18" y="310" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ DATA</text>
+<rect x="100" y="305" width="637" height="1" fill="#2b6fd6" opacity=".32"/>
+  <g transform="translate(18 326)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-3.95s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="#ff7a59" fill-opacity=".09" stroke="#ff7a59" stroke-width="2"/>
+    <path d="M5 0H106V5H111V37H106V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#6bccec" d="M6 0h1v1h-1zM4 1h2v1h-2zM7 1h2v1h-2zM2 2h2v1h-2zM5 2h4v1h-4zM10 2h1v1h-1zM0 3h2v1h-2zM3 3h4v1h-4zM8 3h4v1h-4zM1 4h4v1h-4zM6 4h4v1h-4zM11 4h2v1h-2zM0 5h1v1h-1zM3 5h4v1h-4zM8 5h2v1h-2zM0 6h3v1h-3zM5 6h2v1h-2zM0 7h5v1h-5zM0 8h5v1h-5zM0 9h3v1h-3zM4 9h1v1h-1zM2 10h3v1h-3zM4 11h1v1h-1z"/><path fill="#477dde" d="M12 5h1v1h-1zM7 6h1v1h-1zM10 6h3v1h-3zM6 7h2v1h-2zM9 7h2v1h-2zM12 7h1v1h-1zM6 8h2v1h-2zM9 8h2v1h-2zM12 8h1v1h-1zM6 9h2v1h-2zM9 9h2v1h-2zM12 9h1v1h-1zM6 10h2v1h-2zM9 10h1v1h-1zM6 11h2v1h-2zM6 12h1v1h-1z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ff7a59">NumPy</text>
+  </g></g>
+  <g transform="translate(144 326)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-3.72s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#ff3df2" fill-opacity=".09" stroke="#ff3df2" stroke-width="2"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#777dff" d="M4 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM7 5h1v1h-1zM4 6h1v1h-1zM7 6h1v1h-1zM4 7h1v1h-1zM4 8h1v1h-1zM7 10h1v1h-1zM7 11h1v1h-1zM7 12h1v1h-1z"/><path fill="#9095ff" d="M7 1h1v1h-1zM7 2h1v1h-1zM7 3h1v1h-1zM4 10h1v1h-1zM4 11h1v1h-1z"/><path fill="#e9e7ff" d="M1 2h1v1h-1zM1 3h1v1h-1zM10 3h1v1h-1zM1 4h1v1h-1zM10 4h1v1h-1zM1 5h1v1h-1zM10 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM1 8h1v1h-1zM10 8h1v1h-1zM1 9h1v1h-1zM10 9h1v1h-1zM10 10h1v1h-1z"/><path fill="#ff4077" d="M4 4h1v1h-1z"/><path fill="#ffd719" d="M7 8h1v1h-1z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ff3df2">Pandas</text>
+  </g></g>
+  <text x="18" y="406" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" letter-spacing="3" fill="#8d9ad6">▸ TOOLS</text>
+<rect x="112" y="401" width="625" height="1" fill="#2b6fd6" opacity=".32"/>
+  <g transform="translate(18 422)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-3.60s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="#5cc8ff" fill-opacity=".09" stroke="#5cc8ff" stroke-width="2"/>
+    <path d="M5 0H86V5H91V37H86V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#ff6242" d="M6 0h1v1h-1zM5 1h3v1h-3zM6 2h3v1h-3zM3 3h2v1h-2zM7 3h3v1h-3zM2 4h3v1h-3zM8 4h3v1h-3zM1 5h5v1h-5zM7 5h1v1h-1zM10 5h2v1h-2zM0 6h6v1h-6zM7 6h1v1h-1zM10 6h3v1h-3zM1 7h5v1h-5zM7 7h5v1h-5zM2 8h3v1h-3zM7 8h4v1h-4zM3 9h2v1h-2zM7 9h3v1h-3zM4 10h5v1h-5zM5 11h3v1h-3zM6 12h1v1h-1z"/><path fill="#090e29" d="M4 2h2v1h-2zM5 3h2v1h-2zM5 4h3v1h-3zM6 5h1v1h-1zM8 5h2v1h-2zM6 6h1v1h-1zM8 6h2v1h-2zM6 7h1v1h-1zM5 8h2v1h-2zM5 9h2v1h-2z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#5cc8ff">Git</text>
+  </g></g>
+  <g transform="translate(124 422)"><g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 -3;0 0;0 0" keyTimes="0;.06;.13;.19;1" begin="-3.37s" dur="5s" repeatCount="indefinite"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#0d1233"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="#ffb703" fill-opacity=".09" stroke="#ffb703" stroke-width="2"/>
+    <path d="M5 0H116V5H121V37H116V42H5V37H0V5H5Z" fill="url(#sl)"/>
+    <g transform="translate(12 10) scale(1.66)" shape-rendering="crispEdges"><path fill="#e9e6ff" d="M4 0h5v1h-5zM2 1h9v1h-9zM1 2h2v1h-2zM5 2h3v1h-3zM10 2h2v1h-2zM1 3h2v1h-2zM10 3h2v1h-2zM0 4h2v1h-2zM11 4h2v1h-2zM0 5h2v1h-2zM11 5h2v1h-2zM0 6h2v1h-2zM11 6h2v1h-2zM0 7h3v1h-3zM10 7h3v1h-3zM0 8h4v1h-4zM9 8h4v1h-4zM1 9h1v1h-1zM3 9h2v1h-2zM8 9h4v1h-4zM1 10h2v1h-2zM8 10h4v1h-4zM2 11h3v1h-3zM8 11h3v1h-3zM4 12h1v1h-1zM8 12h1v1h-1z"/><path fill="#090e29" d="M3 2h2v1h-2zM8 2h2v1h-2zM3 3h7v1h-7zM2 4h9v1h-9zM2 5h9v1h-9zM2 6h9v1h-9zM3 7h7v1h-7zM4 8h5v1h-5zM2 9h1v1h-1zM5 9h3v1h-3zM3 10h5v1h-5zM5 11h3v1h-3zM5 12h3v1h-3z"/></g>
+    <text x="44" y="27" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="16" font-weight="700" fill="#ffb703">GitHub</text>
+  </g></g>
 </svg>
